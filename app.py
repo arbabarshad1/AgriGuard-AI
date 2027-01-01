@@ -454,7 +454,7 @@ elif page == "Outbreak Prediction":
                 "Rainfall (mm)": rainfall,
             }
             st.session_state.prediction_history.append(record)
-save_alert(crop, pest, probability if probability is not None else float(prediction), threshold=0.50)
+
             st.markdown("### Prediction Result")
             metric_col, status_col = st.columns([1, 1.4])
             with metric_col:
